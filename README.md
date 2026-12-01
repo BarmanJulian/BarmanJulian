@@ -1,32 +1,70 @@
-<!-- Crear un repo PÚBLICO llamado exactamente BarmanJulian (igual a tu usuario) y pegar esto como README.md -->
+<div align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img src="assets/hero-light.svg" alt="Julian Barman — Desarrollador de software" width="100%" />
+</picture>
 
-<h1 align="center">Hola, soy Julian 👋</h1>
-<h3 align="center">Desarrollador de software · Técnico en telecomunicaciones · Luque, Córdoba 🇦🇷</h3>
+  <a href="https://www.linkedin.com/in/julian-barman-8714b9292">
+    <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" />
+  <img src="assets/btn-linkedin-light.svg" alt="Conectar en LinkedIn" width="238" />
+</picture>
+  </a>
+  <a href="https://barmanjulian.github.io/Portafolio/">
+    <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" />
+  <img src="assets/btn-github-light.svg" alt="Ver mi portafolio" width="238" />
+</picture>
+  </a>
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-head-dark.svg" />
+  <img src="assets/about-head-light.svg" alt="Sobre mí" width="100%" />
+</picture>
 
-## Sobre mí
+Desarrollador de software de Luque, Córdoba, con más de 4 años de experiencia técnica en redes y fibra óptica. Estudio la **Tecnicatura Superior en Desarrollo de Software** y, con mi marca **JN Desarrollo de Software**, hago sitios y sistemas web para clientes y automatizo procesos con **IA**. Próximo paso: licenciatura en Inteligencia Artificial.
 
-Más de 4 años como técnico general en un ISP (fibra óptica, OLT/ONU Huawei) y estudiante de la Tecnicatura Superior en Desarrollo de Software, con formación en infraestructura de redes (Universidad Santo Domingo, 2023) y ciberseguridad (CodeHouse, 2025). Con mi marca **JN Desarrollo de Software** hago sitios y sistemas web para clientes y automatizo procesos con IA. Próximo paso: licenciatura en Inteligencia Artificial.
+<br>
 
-## Proyectos destacados
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-head-dark.svg" />
+  <img src="assets/work-head-light.svg" alt="Proyectos destacados" width="100%" />
+</picture>
+</div>
 
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| Cooperativa de Luque (repo privado, ver [portafolio](https://barmanjulian.github.io/Portafolio/#coop)) | Sitio institucional de una cooperativa de servicios públicos, con noticias, planes y pago de facturas | React, TypeScript, Tailwind, Supabase |
-| [Gestión de cheques con IA](https://github.com/BarmanJulian/ChequesAutomaticosIA) | De la foto del cheque a un dashboard: lectura con Claude (visión), validación y alertas. [Demo en vivo](https://barmanjulian.github.io/ChequesAutomaticosIA/) | Node.js, Claude API, SQLite |
+<a href="https://barmanjulian.github.io/Portafolio/#coop">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-coop-dark.svg" />
+  <img src="assets/work-coop-light.svg" alt="Web de la Cooperativa de Luque: React, TypeScript, Supabase. Código privado" width="100%" />
+</picture>
+</a>
+<a href="https://github.com/BarmanJulian/ChequesAutomaticosIA">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-cheques-dark.svg" />
+  <img src="assets/work-cheques-light.svg" alt="Gestión de cheques con IA: Node.js, Claude API, SQLite" width="100%" />
+</picture>
+</a>
 
-## Contacto
+<sub>Nota: el código de la cooperativa está en un repositorio privado por acuerdo con el cliente. Capturas y detalle en el <a href="https://barmanjulian.github.io/Portafolio/">portafolio</a>. Demo del sistema de cheques: <a href="https://barmanjulian.github.io/ChequesAutomaticosIA/">barmanjulian.github.io/ChequesAutomaticosIA</a>.</sub>
 
-🌐 Portafolio: [barmanjulian.github.io/Portafolio](https://barmanjulian.github.io/Portafolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/julian-barman-8714b9292) · ✉️ barmanjuliannahuel@gmail.com
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+  <img src="assets/stack-light.svg" alt="Tecnologías: React, TypeScript, Node.js, Supabase, SQLite, Claude API, n8n, Git" width="100%" />
+</picture>
+
+<br><br>
+
+<div align="center">
+<a href="https://www.linkedin.com/in/julian-barman-8714b9292">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+  <img src="assets/footer-light.svg" alt="Hablemos de tu próximo proyecto" width="100%" />
+</picture>
+</a>
+</div>
+
+<sub>Contacto: barmanjuliannahuel@gmail.com · <a href="https://www.linkedin.com/in/julian-barman-8714b9292">LinkedIn</a> · <a href="https://barmanjulian.github.io/Portafolio/">Portafolio</a></sub>
