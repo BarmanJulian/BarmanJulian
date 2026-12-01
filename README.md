@@ -1,3 +1,5 @@
+<!-- Crear un repo PÚBLICO llamado exactamente BarmanJulian (igual a tu usuario) y pegar esto como README.md -->
+
 <h1 align="center">Hola, soy Julian 👋</h1>
 <h3 align="center">Desarrollador de software · Técnico en telecomunicaciones · Luque, Córdoba 🇦🇷</h3>
 
@@ -8,6 +10,8 @@
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
@@ -21,7 +25,7 @@ Más de 4 años como técnico general en un ISP (fibra óptica, OLT/ONU Huawei) 
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | Cooperativa de Luque (repo privado, ver [portafolio](https://barmanjulian.github.io/Portafolio/#coop)) | Sitio institucional de una cooperativa de servicios públicos, con noticias, planes y pago de facturas | React, TypeScript, Tailwind, Supabase |
-| [Gestión de cheques con IA](https://github.com/BarmanJulian/Automatizacion-de-cheques-INGENIERIA) | De la foto del cheque a un dashboard: OCR con Gemini, validación y alertas | n8n, Gemini, PostgreSQL |
+| [Gestión de cheques con IA](https://github.com/BarmanJulian/ChequesAutomaticosIA) | De la foto del cheque a un dashboard: lectura con Claude (visión), validación y alertas. [Demo en vivo](https://barmanjulian.github.io/ChequesAutomaticosIA/) | Node.js, Claude API, SQLite |
 
 ## Contacto
 
