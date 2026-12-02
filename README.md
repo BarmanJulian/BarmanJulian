@@ -5,14 +5,18 @@
   <img src="assets/hero-light.svg?v=2" alt="Julian Barman, desarrollador de software. React, TypeScript, Node.js y Claude API. Freelance en JN Desarrollo de Software." width="100%" />
 </picture>
 
-<a href="https://www.linkedin.com/in/julian-barman-8714b9292"><picture>
+<a href="https://www.linkedin.com/in/julian-barman-8714b9292">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg?v=2" />
   <img src="assets/btn-linkedin-light.svg?v=2" alt="LinkedIn: conectemos profesionalmente" width="238" />
-</picture></a>
-<a href="https://barmanjulian.github.io/Portafolio/"><picture>
+</picture>
+</a>
+<a href="https://barmanjulian.github.io/Portafolio/">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/btn-portafolio-dark.svg?v=2" />
   <img src="assets/btn-portafolio-light.svg?v=2" alt="Portafolio: proyectos, capturas y demos" width="238" />
-</picture></a>
+</picture>
+</a>
 
 </div>
 
@@ -28,15 +32,19 @@ Soy desarrollador de software de Luque, Córdoba. Hago **sitios y sistemas web a
   <img src="assets/work-head-light.svg?v=2" alt="Proyectos destacados" width="100%" />
 </picture>
 
-<a href="https://barmanjulian.github.io/Portafolio/#coop"><picture>
+<a href="https://barmanjulian.github.io/Portafolio/#coop">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-coop-dark.svg?v=2" />
   <img src="assets/work-coop-light.svg?v=2" alt="Cooperativa de Luque: sitio y panel de administración. React, TypeScript, Tailwind, Supabase. Repositorio privado." width="100%" />
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/BarmanJulian/ChequesAutomaticosIA"><picture>
+<a href="https://github.com/BarmanJulian/ChequesAutomaticosIA">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-cheques-dark.svg?v=2" />
   <img src="assets/work-cheques-light.svg?v=2" alt="Gestión de cheques con IA: de la foto al dashboard. Node.js, Claude API, SQLite, Postman." width="100%" />
-</picture></a>
+</picture>
+</a>
 
 <sub>El código de la cooperativa está en un repositorio privado por acuerdo con el cliente; hay capturas en el <a href="https://barmanjulian.github.io/Portafolio/#coop">portafolio</a>. Sistema de cheques: <a href="https://barmanjulian.github.io/ChequesAutomaticosIA/">demo en vivo</a> · <a href="https://github.com/BarmanJulian/ChequesAutomaticosIA">repositorio</a>.</sub>
 
@@ -47,10 +55,12 @@ Soy desarrollador de software de Luque, Córdoba. Hago **sitios y sistemas web a
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/julian-barman-8714b9292"><picture>
+<a href="https://www.linkedin.com/in/julian-barman-8714b9292">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=2" />
   <img src="assets/footer-light.svg?v=2" alt="Hablemos de tu próximo proyecto. LinkedIn o barmanjuliannahuel@gmail.com" width="100%" />
-</picture></a>
+</picture>
+</a>
 
 <sub>Estética inspirada en los perfiles de <a href="https://github.com/MatiasBorsini">Matías Borsini</a> y <a href="https://github.com/aahil-khan/aahil-khan">Aahil Khan</a>. Logotipos: <a href="https://github.com/devicons/devicon">Devicon</a> y <a href="https://github.com/simple-icons/simple-icons">Simple Icons</a>. Las imágenes se generan con <code>scripts/render_profile.py</code>.</sub>
 
