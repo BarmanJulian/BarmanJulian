@@ -62,6 +62,4 @@ Soy desarrollador de software de Luque, Córdoba. Hago **sitios y sistemas web a
 </picture>
 </a>
 
-<sub>Estética inspirada en los perfiles de <a href="https://github.com/MatiasBorsini">Matías Borsini</a> y <a href="https://github.com/aahil-khan/aahil-khan">Aahil Khan</a>. Logotipos: <a href="https://github.com/devicons/devicon">Devicon</a> y <a href="https://github.com/simple-icons/simple-icons">Simple Icons</a>. Las imágenes se generan con <code>scripts/render_profile.py</code>.</sub>
-
 </div>
